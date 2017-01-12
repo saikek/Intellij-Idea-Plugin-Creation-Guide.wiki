@@ -4,7 +4,7 @@ You are able to create your own console and print usefull information there.
 ![Console window example](https://github.com/saikek/Intellij-Idea-Plugin-Creation-Guide/blob/master/ConsoleOutput/wiki/ConsolePanel.png?raw=true)
 
 # Implementation Details:
-As for all UI components you need to `*Factory` class that would describe this panel.
+As for all UI components you need to `*Factory` class that would describe this panel, add header and map Panel to IDE.
 
 And `*Panel` class that would describe Panel layout.
 
