@@ -19,7 +19,9 @@ Create class that would implement `RelatedItemLineMarkerProvider` interface.
     protected void collectNavigationMarkers(@NotNull PsiElement element,
                                             Collection<? super RelatedItemLineMarkerInfo> result) {
 ```
-Inside method implement the logic - search for Class / variable name, parent class, etc.
+Update body of `collectNavigationMarkers` method with the logic - search for Class / variable name, parent class, etc.
+
+Change text style, update icons on toolbar.
 
 and finally return the updated element.
 ```java
